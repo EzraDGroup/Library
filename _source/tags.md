@@ -261,3 +261,8 @@ Hidden search tags for each card. Tell Claude any changes (e.g. "remove *marriag
 - **The Covenant of Creation** (Covenant Study · Lesson 1): adam, image of god, sabbath, covenant, creation, marriage, obedience, worship, church, sovereignty of god, Genesis, Hebrews, Exodus
 
 - **Under Law, Under Grace, Under Christ** (Taking Thoughts Captive): justification, antinomianism, legalism, lordship salvation, obedience, god's law, faith, covenant, grace, sin, salvation, Romans, Exodus, Matthew
+
+## Kingdom Dialogues
+
+- **The Root or the Leaves?** (Kingdom Dialogues 01 · Illustrated Summary): worldview, kingdom of god, christ's lordship, discipleship, apologetics, Mark
+- **The Root or the Leaves?** (Kingdom Dialogues 01 · Reading Version): worldview, kingdom of god, christ's lordship, discipleship, apologetics, marriage, government, creation, children, forgiveness, Mark

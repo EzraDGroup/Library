@@ -204,6 +204,7 @@ Hidden search tags for each card. Tell Claude any changes (e.g. "remove *marriag
 
 ## Sermons
 
+- **Joy to the World** (Sermon Highlights): joy, worship, salvation, christ's lordship, kingdom of god, creation, judgment, second coming, advent, christmas, promises of god, Psalms, Genesis, Romans
 - **Remembering the Love of the Lord** (Pre-Sermon Notes): confession, remembrance, thanksgiving, love, salvation, sin, worship, repentance, obedience, Psalms
 - **The Children of the Covenant** (Sermon Highlights): circumcision, infant baptism, covenant, children, promises of god, baptism, faith, marriage, prayer, Genesis, Galatians
 - **The Covenant Promise** (Pre-Sermon Notes): circumcision, abraham, promises of god, covenant, faith, baptism, family, nations, identity, Genesis, Galatians

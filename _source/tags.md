@@ -285,3 +285,4 @@ Hidden search tags for each card. Tell Claude any changes (e.g. "remove *marriag
 - **Mark** (New Testament Quick Reference Guide): quick reference, bible study, gospels, new testament, jesus, resurrection, servant, discipleship, miracles, the cross, faith, gospel, Mark
 - **Luke** (New Testament Quick Reference Guide): quick reference, bible study, gospels, new testament, jesus, resurrection, salvation, holy spirit, prayer, parables, the poor, forgiveness, Luke
 - **John** (New Testament Quick Reference Guide): quick reference, bible study, gospels, new testament, jesus, resurrection, belief, eternal life, I AM, signs, love, holy spirit, John
+- **Acts** (New Testament Quick Reference Guide): quick reference, bible study, new testament, jesus, resurrection, holy spirit, pentecost, church, evangelism, missions, paul, prayer, great commission, grace, Acts

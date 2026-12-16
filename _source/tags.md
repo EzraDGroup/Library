@@ -277,3 +277,10 @@ Hidden search tags for each card. Tell Claude any changes (e.g. "remove *marriag
 - **Leviticus** (Old Testament Quick Reference Guide): quick reference, bible study, pentateuch, torah, old testament, moses, holiness, atonement, sacrifice, priesthood, god's law, worship, love, Leviticus
 - **Numbers** (Old Testament Quick Reference Guide): quick reference, bible study, pentateuch, torah, old testament, moses, wilderness, unbelief, grumbling, leadership, faithfulness, blessing, Numbers
 - **Deuteronomy** (Old Testament Quick Reference Guide): quick reference, bible study, pentateuch, torah, old testament, moses, love, covenant, god's law, obedience, remember, children, justice, Deuteronomy
+
+## New Testament Quick Reference Guides
+
+- **Matthew** (New Testament Quick Reference Guide): quick reference, bible study, gospels, new testament, jesus, resurrection, kingdom of god, sermon on the mount, fulfillment, parables, great commission, church, Matthew
+- **Mark** (New Testament Quick Reference Guide): quick reference, bible study, gospels, new testament, jesus, resurrection, servant, discipleship, miracles, the cross, faith, gospel, Mark
+- **Luke** (New Testament Quick Reference Guide): quick reference, bible study, gospels, new testament, jesus, resurrection, salvation, holy spirit, prayer, parables, the poor, forgiveness, Luke
+- **John** (New Testament Quick Reference Guide): quick reference, bible study, gospels, new testament, jesus, resurrection, belief, eternal life, I AM, signs, love, holy spirit, John

@@ -273,6 +273,7 @@ Hidden search tags for each card. Tell Claude any changes (e.g. "remove *marriag
 ## Old Testament Quick Reference Guides
 
 - **Genesis** (Old Testament Quick Reference Guide): quick reference, bible study, pentateuch, torah, old testament, moses, creation, sin, covenant, blessing, election, providence, promises of god, Genesis
+- **Exodus** (Old Testament Quick Reference Guide): quick reference, bible study, pentateuch, torah, old testament, moses, redemption, passover, covenant, god's law, ten commandments, tabernacle, worship, Exodus
 - **Leviticus** (Old Testament Quick Reference Guide): quick reference, bible study, pentateuch, torah, old testament, moses, holiness, atonement, sacrifice, priesthood, god's law, worship, love, Leviticus
 - **Numbers** (Old Testament Quick Reference Guide): quick reference, bible study, pentateuch, torah, old testament, moses, wilderness, unbelief, grumbling, leadership, faithfulness, blessing, Numbers
 - **Deuteronomy** (Old Testament Quick Reference Guide): quick reference, bible study, pentateuch, torah, old testament, moses, love, covenant, god's law, obedience, remember, children, justice, Deuteronomy

@@ -269,3 +269,10 @@ Hidden search tags for each card. Tell Claude any changes (e.g. "remove *marriag
 - **The Root or the Leaves?** (Kingdom Dialogues 01 · Illustrated Summary): worldview, kingdom of god, christ's lordship, discipleship, apologetics, Mark
 - **The Root or the Leaves?** (Kingdom Dialogues 01 · Reading Version): worldview, kingdom of god, christ's lordship, discipleship, apologetics, marriage, government, creation, children, forgiveness, Mark
 - **The Root or the Leaves?** (Kingdom Dialogues 01 · Illustrated Edition (Second Edition)): worldview, kingdom of god, christ's lordship, discipleship, creation, purpose, truth, church, bible study, sovereignty of god, Colossians, Ephesians, Genesis
+
+## Old Testament Quick Reference Guides
+
+- **Genesis** (Old Testament Quick Reference Guide): quick reference, bible study, pentateuch, torah, old testament, moses, creation, sin, covenant, blessing, election, providence, promises of god, Genesis
+- **Leviticus** (Old Testament Quick Reference Guide): quick reference, bible study, pentateuch, torah, old testament, moses, holiness, atonement, sacrifice, priesthood, god's law, worship, love, Leviticus
+- **Numbers** (Old Testament Quick Reference Guide): quick reference, bible study, pentateuch, torah, old testament, moses, wilderness, unbelief, grumbling, leadership, faithfulness, blessing, Numbers
+- **Deuteronomy** (Old Testament Quick Reference Guide): quick reference, bible study, pentateuch, torah, old testament, moses, love, covenant, god's law, obedience, remember, children, justice, Deuteronomy

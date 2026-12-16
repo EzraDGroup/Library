@@ -69,6 +69,7 @@ Hidden search tags for each card. Tell Claude any changes (e.g. "remove *marriag
 - **What Is the Gospel?** (Foundations Booklet): gospel, sin, hope, church, repentance, forgiveness, love
 - **Why Does Easter Matter?** (Foundations Booklet): easter, resurrection, church, the cross, sin
 - **Kaizen in the Bible: Sanctification** (Ezra Discipleship Notes): sanctification, obedience, discipleship, grace, salvation, wisdom, Philippians
+- **Ordo Salutis** (Ezra Discipleship · Study Booklet): salvation, ordo salutis, order of salvation, election, predestination, calling, regeneration, faith, repentance, justification, adoption, sanctification, perseverance, glorification, doctrines of grace, sovereignty of god, grace, Romans, Ephesians, John
 - **A Priori vs. A Posteriori Knowledge and Biblical Conscience** (Q&A Chart): conscience, bible study, god's law, culture, apologetics, truth, sin, Romans, Ephesians, 1 Timothy
 - **Westminster Standards Harmonized (Modern English)** (Westminster Standards): westminster, creation, sin, catechism, covenant, grace, faith
 - **The Westminster Confession of Faith in Plain English** (Westminster Standards): faith, westminster, salvation, church, holy spirit, creation, sin

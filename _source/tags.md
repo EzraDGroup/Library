@@ -322,3 +322,21 @@ Hidden search tags for each card. Tell Claude any changes (e.g. "remove *marriag
 - **Spiritual Disciplines for the Christian Life** (Quick Study Guide · Donald S. Whitney): study guide, book study, christian books, donald s. whitney, spiritual disciplines, prayer, fasting, bible reading, godliness, discipleship
 - **Understanding the Times** (Quick Study Guide · David A. Noebel): study guide, book study, christian books, david a. noebel, worldview, marxism, secular humanism, postmodernism, politics, apologetics
 - **Finding Truth** (Quick Study Guide · Nancy Pearcey): study guide, book study, christian books, nancy pearcey, worldview, idolatry, truth, apologetics
+- **Christian Ethics** (Quick Study Guide · Wayne Grudem): study guide, book study, christian books, wayne grudem, ethics, ten commandments, god's law, morality
+- **Understanding Scripture** (Quick Study Guide · Wayne Grudem, C. John Collins and Thomas R. Schreiner, eds.): study guide, book study, christian books, wayne grudem, c. john collins, thomas r. schreiner, bible, canon, inerrancy, hermeneutics, bible study
+- **Politics According to the Bible** (Quick Study Guide · Wayne Grudem): study guide, book study, christian books, wayne grudem, politics, government, citizenship, good governance
+- **Understanding the Big Picture of the Bible** (Quick Study Guide · Wayne Grudem, C. John Collins and Thomas R. Schreiner, eds.): study guide, book study, christian books, wayne grudem, c. john collins, thomas r. schreiner, bible, biblical theology, hermeneutics, bible study
+- **Systematic Theology** (Quick Study Guide · Wayne Grudem): study guide, book study, christian books, wayne grudem, systematic theology, doctrine, reformed theology
+- **Christian Beliefs** (Quick Study Guide · Wayne Grudem): study guide, book study, christian books, wayne grudem, doctrine, basics, discipleship
+- **Free Grace Theology** (Quick Study Guide · Wayne Grudem): study guide, book study, christian books, wayne grudem, gospel, salvation, faith, repentance, assurance, lordship salvation
+- **Apologetics in Conversation** (Quick Study Guide · Vincent Cheung): study guide, book study, christian books, vincent cheung, apologetics, presuppositionalism, evangelism
+- **Captive to Reason** (Quick Study Guide · Vincent Cheung): study guide, book study, christian books, vincent cheung, apologetics, philosophy, presuppositionalism
+- **On Good and Evil** (Quick Study Guide · Vincent Cheung): study guide, book study, christian books, vincent cheung, ethics, logic, problem of evil, sovereignty of god
+- **Presuppositional Confrontations** (Quick Study Guide · Vincent Cheung): study guide, book study, christian books, vincent cheung, apologetics, presuppositionalism, Acts
+- **Renewing the Mind** (Quick Study Guide · Vincent Cheung): study guide, book study, christian books, vincent cheung, discernment, christian living, discipleship
+- **Systematic Theology** (Quick Study Guide · Vincent Cheung): study guide, book study, christian books, vincent cheung, systematic theology, doctrine, reformed theology
+- **The View from Above** (Quick Study Guide · Vincent Cheung): study guide, book study, christian books, vincent cheung, John, gospel, expository
+- **Ultimate Questions** (Quick Study Guide · Vincent Cheung): study guide, book study, christian books, vincent cheung, apologetics, philosophy, salvation
+- **Stealing from God** (Quick Study Guide · Frank Turek): study guide, book study, christian books, frank turek, apologetics, atheism, worldview
+- **Countering the Claims of Evangelical Feminism** (Quick Study Guide · Wayne Grudem): study guide, book study, christian books, wayne grudem, manhood, womanhood, complementarianism, marriage, church
+- **The Poverty of Nations** (Quick Study Guide · Wayne Grudem and Barry Asmus): study guide, book study, christian books, wayne grudem, barry asmus, economics, poverty, government, good governance

@@ -357,3 +357,13 @@ Hidden search tags for each card. Tell Claude any changes (e.g. "remove *marriag
 - **The Gospel Comes with a House Key** (Quick Study Guide · Rosaria Butterfield): study guide, book study, christian books, rosaria butterfield, hospitality, evangelism, church, christian living
 - **The Nature of the American System** (Quick Study Guide · R. J. Rushdoony): study guide, book study, christian books, r. j. rushdoony, american history, religious liberty, government, good governance, christian reconstruction
 - **The Mark of the Christian** (Quick Study Guide · Francis A. Schaeffer): study guide, book study, christian books, francis a. schaeffer, love, unity, church, apologetics
+- **The Secret Thoughts of an Unlikely Convert** (Quick Study Guide · Rosaria Butterfield): study guide, book study, christian books, rosaria butterfield, conversion, testimony, sexuality, hospitality, church
+- **The United States: A Christian Republic** (Quick Study Guide · R. J. Rushdoony): study guide, book study, christian books, r. j. rushdoony, american history, government, good governance, liberty, christian reconstruction
+- **The Westminster Confession of Faith** (Quick Study Guide · Surrendra Gangadean): study guide, book study, christian books, surrendra gangadean, westminster standards, confession, reformed theology, doctrine
+- **The Westminster Shorter and Larger Catechisms** (Quick Study Guide · Surrendra Gangadean): study guide, book study, christian books, surrendra gangadean, westminster standards, catechism, reformed theology, doctrine
+- **The Will of God or the Will of Man?** (Quick Study Guide · Mark R. Rushdoony): study guide, book study, christian books, mark r. rushdoony, sovereignty of god, free will, election, doctrines of grace, salvation
+- **Total Truth** (Quick Study Guide · Nancy Pearcey): study guide, book study, christian books, nancy pearcey, worldview, culture, sacred secular divide, apologetics
+- **What Is the Mission of the Church?** (Quick Study Guide · Kevin DeYoung and Greg Gilbert): study guide, book study, christian books, kevin deyoung, greg gilbert, church, mission, great commission, social justice, gospel
+- **50 Core Truths of the Christian Faith** (Quick Study Guide · Gregg R. Allison): study guide, book study, christian books, gregg r. allison, doctrine, systematic theology, basics, teaching
+- **The Allure of Gentleness** (Quick Study Guide · Dallas Willard): study guide, book study, christian books, dallas willard, apologetics, gentleness, evangelism, 1 Peter
+- **Openness Unhindered** (Quick Study Guide · Rosaria Butterfield): study guide, book study, christian books, rosaria butterfield, sexuality, identity, union with christ, sanctification

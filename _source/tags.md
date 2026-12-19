@@ -340,3 +340,20 @@ Hidden search tags for each card. Tell Claude any changes (e.g. "remove *marriag
 - **Stealing from God** (Quick Study Guide · Frank Turek): study guide, book study, christian books, frank turek, apologetics, atheism, worldview
 - **Countering the Claims of Evangelical Feminism** (Quick Study Guide · Wayne Grudem): study guide, book study, christian books, wayne grudem, manhood, womanhood, complementarianism, marriage, church
 - **The Poverty of Nations** (Quick Study Guide · Wayne Grudem and Barry Asmus): study guide, book study, christian books, wayne grudem, barry asmus, economics, poverty, government, good governance
+- **Christianity and the State** (Quick Study Guide · R. J. Rushdoony): study guide, book study, christian books, r. j. rushdoony, government, politics, law, good governance, christ's lordship, christian reconstruction
+- **Escape from Reason** (Quick Study Guide · Francis A. Schaeffer): study guide, book study, christian books, francis a. schaeffer, philosophy, worldview, apologetics, culture
+- **Frank Schaeffer, Will You Please Shut Up!** (Quick Study Guide · Jay Rogers): study guide, book study, christian books, jay rogers, postmodernism, culture, truth, worldview
+- **God’s Plan for Victory** (Quick Study Guide · R. J. Rushdoony): study guide, book study, christian books, r. j. rushdoony, eschatology, postmillennialism, kingdom of god, great commission, christian reconstruction
+- **The Great Omission** (Quick Study Guide · Dallas Willard): study guide, book study, christian books, dallas willard, discipleship, great commission, spiritual disciplines, spiritual formation, Matthew
+- **He Is There and He Is Not Silent** (Quick Study Guide · Francis A. Schaeffer): study guide, book study, christian books, francis a. schaeffer, philosophy, epistemology, apologetics, existence of god
+- **How Should We Then Live?** (Quick Study Guide · Francis A. Schaeffer): study guide, book study, christian books, francis a. schaeffer, culture, history, worldview, western civilization
+- **I Don’t Have Enough Faith to Be an Atheist** (Quick Study Guide · Norman L. Geisler and Frank Turek): study guide, book study, christian books, norman l. geisler, frank turek, apologetics, atheism, existence of god, resurrection, truth
+- **Presupposing: How to Defend the Faith** (Quick Study Guide · David R. Leigh): study guide, book study, christian books, david r. leigh, apologetics, presuppositionalism, schaeffer, van til
+- **Saving Leonardo** (Quick Study Guide · Nancy Pearcey): study guide, book study, christian books, nancy pearcey, worldview, art, culture, secularism
+- **Tactics** (Quick Study Guide · Gregory Koukl): study guide, book study, christian books, gregory koukl, apologetics, evangelism, conversation
+- **The Apologetics of Francis Schaeffer** (Quick Study Guide · David P. Hoover): study guide, book study, christian books, david p. hoover, apologetics, schaeffer, method
+- **The “Atheism” of the Early Church** (Quick Study Guide · R. J. Rushdoony): study guide, book study, christian books, r. j. rushdoony, church history, christ's lordship, government, christian reconstruction
+- **The Divine Conspiracy** (Quick Study Guide · Dallas Willard): study guide, book study, christian books, dallas willard, kingdom of god, discipleship, sermon on the mount, spiritual formation, Matthew
+- **The Gospel Comes with a House Key** (Quick Study Guide · Rosaria Butterfield): study guide, book study, christian books, rosaria butterfield, hospitality, evangelism, church, christian living
+- **The Nature of the American System** (Quick Study Guide · R. J. Rushdoony): study guide, book study, christian books, r. j. rushdoony, american history, religious liberty, government, good governance, christian reconstruction
+- **The Mark of the Christian** (Quick Study Guide · Francis A. Schaeffer): study guide, book study, christian books, francis a. schaeffer, love, unity, church, apologetics

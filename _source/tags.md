@@ -305,3 +305,20 @@ Hidden search tags for each card. Tell Claude any changes (e.g. "remove *marriag
 - **Walking from East to West** (Quick Study Guide · Ravi Zacharias): study guide, book study, apologetics, christian books, ravi zacharias, memoir, conversion, providence, grace
 - **Why Suffering?** (Quick Study Guide · Ravi Zacharias and Vince Vitale): study guide, book study, apologetics, christian books, ravi zacharias, suffering, problem of evil, hope, the cross
 - **Worldviews in Conflict** (Quick Study Guide · Ronald H. Nash): study guide, book study, apologetics, christian books, ronald h. nash, worldview, naturalism, new age, philosophy
+- **Naming the Elephant** (Quick Study Guide · James W. Sire): study guide, book study, christian books, james w. sire, worldview, philosophy, apologetics
+- **The Universe Next Door** (Quick Study Guide · James W. Sire): study guide, book study, christian books, james w. sire, worldview, naturalism, nihilism, existentialism, pantheism, postmodernism, apologetics
+- **Philosophical Foundations for a Christian Worldview** (Quick Study Guide · J. P. Moreland and William Lane Craig): study guide, book study, christian books, j. p. moreland and william lane craig, philosophy, worldview, logic, ethics, science, apologetics
+- **Love Thy Body** (Quick Study Guide · Nancy Pearcey): study guide, book study, christian books, nancy pearcey, sexuality, marriage, abortion, gender, human dignity, worldview
+- **What’s Your Worldview?** (Quick Study Guide · James N. Anderson): study guide, book study, christian books, james n. anderson, worldview, apologetics, truth
+- **Symposium on Creation** (Quick Study Guide · Journal of Christian Reconstruction): study guide, book study, christian books, journal of christian reconstruction, creation, evolution, genesis, science, presuppositionalism
+- **Think Christianly** (Quick Study Guide · Jonathan Morrow): study guide, book study, christian books, jonathan morrow, culture, worldview, apologetics, discipleship
+- **A Treatise on Christian Faith** (Quick Study Guide · Herman Witsius): study guide, book study, christian books, herman witsius, faith, assurance, puritan, reformed theology
+- **An Essay on the Use and Abuse of Reason in Matters of Religion** (Quick Study Guide · Herman Witsius): study guide, book study, christian books, herman witsius, reason, faith, reformed theology, apologetics
+- **On the Character of the True Divine** (Quick Study Guide · Herman Witsius): study guide, book study, christian books, herman witsius, theology, pastoral ministry, godliness, reformed theology
+- **The Economy of the Covenants Between God and Man** (Quick Study Guide · Herman Witsius): study guide, book study, christian books, herman witsius, covenant, covenant theology, reformed theology, salvation
+- **Ten Questions to Diagnose Your Spiritual Health** (Quick Study Guide · Donald S. Whitney): study guide, book study, christian books, donald s. whitney, spiritual growth, sanctification, discipleship, self-examination
+- **Family Worship** (Quick Study Guide · Donald S. Whitney): study guide, book study, christian books, donald s. whitney, family worship, family, children, worship, parenting
+- **Praying the Bible** (Quick Study Guide · Donald S. Whitney): study guide, book study, christian books, donald s. whitney, prayer, psalms, bible reading, devotional
+- **Spiritual Disciplines for the Christian Life** (Quick Study Guide · Donald S. Whitney): study guide, book study, christian books, donald s. whitney, spiritual disciplines, prayer, fasting, bible reading, godliness, discipleship
+- **Understanding the Times** (Quick Study Guide · David A. Noebel): study guide, book study, christian books, david a. noebel, worldview, marxism, secular humanism, postmodernism, politics, apologetics
+- **Finding Truth** (Quick Study Guide · Nancy Pearcey): study guide, book study, christian books, nancy pearcey, worldview, idolatry, truth, apologetics

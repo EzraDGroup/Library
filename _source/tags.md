@@ -286,3 +286,22 @@ Hidden search tags for each card. Tell Claude any changes (e.g. "remove *marriag
 - **Luke** (New Testament Quick Reference Guide): quick reference, bible study, gospels, new testament, jesus, resurrection, salvation, holy spirit, prayer, parables, the poor, forgiveness, Luke
 - **John** (New Testament Quick Reference Guide): quick reference, bible study, gospels, new testament, jesus, resurrection, belief, eternal life, I AM, signs, love, holy spirit, John
 - **Acts** (New Testament Quick Reference Guide): quick reference, bible study, new testament, jesus, resurrection, holy spirit, pentecost, church, evangelism, missions, paul, prayer, great commission, grace, Acts
+
+## Religion Books Quick Study Guides
+
+- **Beyond Opinion** (Quick Study Guide · Ravi Zacharias, ed.): study guide, book study, apologetics, christian books, ravi zacharias, worldview, evangelism, truth, christian living
+- **Can Man Live Without God** (Quick Study Guide · Ravi Zacharias): study guide, book study, apologetics, christian books, ravi zacharias, atheism, meaning, morality, jesus
+- **Contend** (Quick Study Guide · Jason Dollar and Bradley Pinkerton): study guide, book study, apologetics, christian books, jason dollar, youth, gospel, logic, truth
+- **Cries of the Heart** (Quick Study Guide · Ravi Zacharias): study guide, book study, apologetics, christian books, ravi zacharias, assurance, forgiveness, loneliness, worship, prayer
+- **Deliver Us from Evil** (Quick Study Guide · Ravi Zacharias): study guide, book study, apologetics, christian books, ravi zacharias, culture, morality, secularism, evil, grace
+- **Jesus Among Other Gods** (Quick Study Guide · Ravi Zacharias and Kevin Johnson): study guide, book study, apologetics, christian books, ravi zacharias, world religions, jesus, youth, truth
+- **Jesus Among Secular Gods** (Quick Study Guide · Ravi Zacharias and Vince Vitale): study guide, book study, apologetics, christian books, ravi zacharias, secularism, worldview, jesus, truth
+- **Last Days Madness** (Quick Study Guide · Gary DeMar): study guide, book study, apologetics, christian books, gary demar, eschatology, end times, preterism, prophecy, Matthew 24
+- **The Logic of God** (Quick Study Guide · Ravi Zacharias): study guide, book study, apologetics, christian books, ravi zacharias, devotional, reason, discipleship, truth
+- **The Lordship of Christ** (Quick Study Guide · Vern S. Poythress): study guide, book study, apologetics, christian books, vern s. poythress, christ's lordship, vocation, kingdom of god, worldview
+- **The Real Face of Atheism** (Quick Study Guide · Ravi Zacharias): study guide, book study, apologetics, christian books, ravi zacharias, atheism, worldview, morality, meaning
+- **Seeing Christ in All of Scripture** (Quick Study Guide · Peter A. Lillback, ed.): study guide, book study, apologetics, christian books, peter a. lillback, hermeneutics, christ in the old testament, bible study, covenant
+- **There Is a Plan** (Quick Study Guide · Ravi Zacharias): study guide, book study, apologetics, christian books, ravi zacharias, providence, purpose, calling, discipleship
+- **Walking from East to West** (Quick Study Guide · Ravi Zacharias): study guide, book study, apologetics, christian books, ravi zacharias, memoir, conversion, providence, grace
+- **Why Suffering?** (Quick Study Guide · Ravi Zacharias and Vince Vitale): study guide, book study, apologetics, christian books, ravi zacharias, suffering, problem of evil, hope, the cross
+- **Worldviews in Conflict** (Quick Study Guide · Ronald H. Nash): study guide, book study, apologetics, christian books, ronald h. nash, worldview, naturalism, new age, philosophy

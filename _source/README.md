@@ -25,3 +25,5 @@ Conventions:
 - Tags: every card gets hidden `tags` (themes + main Bible books) that the search box matches. Generate with
   `_source/tagger.py` (keyword vocabulary over the card's text, extracted with pdftotext or tesseract), plus
   hand-picked tags in its MANUAL dict. Review copy of all tags: _source/tags.md. Tag new cards when adding them.
+
+Political Quick Reference Guides (topic `political-qrg`) live on the political page: PDFs in political/files, page images in political/pages, thumbs in political/thumbs.

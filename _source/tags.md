@@ -367,3 +367,4 @@ Hidden search tags for each card. Tell Claude any changes (e.g. "remove *marriag
 - **50 Core Truths of the Christian Faith** (Quick Study Guide · Gregg R. Allison): study guide, book study, christian books, gregg r. allison, doctrine, systematic theology, basics, teaching
 - **The Allure of Gentleness** (Quick Study Guide · Dallas Willard): study guide, book study, christian books, dallas willard, apologetics, gentleness, evangelism, 1 Peter
 - **Openness Unhindered** (Quick Study Guide · Rosaria Butterfield): study guide, book study, christian books, rosaria butterfield, sexuality, identity, union with christ, sanctification
+- **Steeling the Mind of America II** (Quick Study Guide · Bill Perkins, ed.): study guide, book study, christian books, bill perkins, john ankerberg, david barton, alan keyes, chuck missler, apologetics, worldview, american history, culture, prophecy
